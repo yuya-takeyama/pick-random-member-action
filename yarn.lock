@@ -1382,10 +1382,10 @@
   resolved "https://registry.yarnpkg.com/@ungap/structured-clone/-/structured-clone-1.4.0.tgz#5e2e1374c0a30b5a42e8b083523a225c6945f88a"
   integrity sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==
 
-"@vercel/ncc@0.33.3":
-  version "0.33.3"
-  resolved "https://registry.yarnpkg.com/@vercel/ncc/-/ncc-0.33.3.tgz#aacc6b3ea9f7b175e0c9a18c9b97e4005a2f4fcc"
-  integrity sha512-JGZ11QV+/ZcfudW2Cz2JVp54/pJNXbsuWRgSh2ZmmZdQBKXqBtIGrwI1Wyx8nlbzAiEFe7FHi4K1zX4//jxTnQ==
+"@vercel/ncc@0.45.1":
+  version "0.45.1"
+  resolved "https://registry.yarnpkg.com/@vercel/ncc/-/ncc-0.45.1.tgz#8ad37d0db6a8f0b3ec1057b7ab1016f5cd121341"
+  integrity sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug==
 
 abab@^2.0.3, abab@^2.0.5:
   version "2.0.5"
